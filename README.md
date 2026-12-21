@@ -5,8 +5,8 @@ Infrastructure as Code (Terraform) and sample datasets accompanying the hands-on
 This repository demonstrates how an AWS serverless data lake handles **backward-compatible schema evolution** versus **breaking schema drift** (`HIVE_PARTITION_SCHEMA_MISMATCH`) across partitioned JSON logs.
 
 > 📖 **Full Walkthrough Article:** Read on  
-> [AWS Builder Center](#) *(replace with your published link)*  
->  [Dev.to](#) *(replace with your published link)*
+> [AWS Builder Center](#) *(https://builder.aws.com/content/3Nh8iFNirpQj8TJPSJDBmBGVUL0/data-discovery-and-query-from-s3-using-aws-glue-and-amazon-athena)*  
+>  [Dev.to](#) *(https://dev.to/dmr4ik/data-discovery-and-query-from-s3-using-aws-glue-and-amazon-athena-2gn9)*
 
 ---
 
